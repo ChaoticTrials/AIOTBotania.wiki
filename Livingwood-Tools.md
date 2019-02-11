@@ -1,5 +1,6 @@
 Livingwood Tools are mainly like the vanilla wooden tools. The difference is shown in the Attack Damage of each tool. The durability and enchantability is increased, too.
 
+
 ### Livingwood Sword/Axe/Pickaxe/Shovel/Hoe
 The Livingwood Sword/Axe/Pickaxe/Shovel/Hoe is like a vanilla Wooden Sword/Axe/Pickaxe/Shovel/Hoe but if it takes damage, it will repaired if there is enough Mana in your inventory.
 
